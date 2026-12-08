@@ -94,9 +94,20 @@ The AQEM is a hobby project, not a measuring instrument. CO2 (SCD40), particulat
 
 ## License
 
-© 2025 Marvin Ramm. Private persons may build, use and develop the AQEM further, **with mandatory attribution**:
+The AQEM is **source-available** for noncommercial use:
 
-- Firmware (`firmware/`): [PolyForm Noncommercial 1.0.0](LICENSE)
-- Hardware and documentation: [CC BY-NC 4.0](hardware/LICENSE)
+| Part | License |
+|---|---|
+| Firmware (`firmware/`) | [PolyForm Noncommercial 1.0.0](LICENSE) |
+| Hardware and documentation | [CC BY-NC 4.0](hardware/LICENSE) |
 
-Credit "AQEM by Marvin Ramm" with a link to this repository. **If you earn money with the AQEM or a design based on it, you need my agreement and I get a share** – contact marvin@ramm-eng.de. Details are in [LICENSING.md](LICENSING.md).
+| | |
+|---|---|
+| ✅ Private use: building, using and developing it further | free, with **attribution**: credit "AQEM by Marvin Ramm" with a link to this repository |
+| ✅ Use in schools, universities, non-profit organisations and for personal research | free, with attribution |
+| ✅ Publishing modified versions | free, under the same terms and with attribution |
+| 💼 **Commercial use** (selling boards, kits, PCBs or devices, use in a product or paid service) | **only with my prior agreement**, with a share of the revenue or profit. Contact marvin@ramm-eng.de |
+
+Details and the exact attribution text are in [LICENSING.md](LICENSING.md).
+
+Copyright © 2025 Marvin Ramm
